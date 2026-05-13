@@ -1,2 +1,2 @@
 const message = 'Application prête';
-alert(message);
+alert(message);test hook commit-msg
